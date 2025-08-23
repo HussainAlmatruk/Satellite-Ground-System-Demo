@@ -1,5 +1,6 @@
 # Satellite-Ground-System-Demo
 CubeSat "Ops-in-a-Box" - A Simulated Ground Segment
+
 A simulated satellite ground segment using Open MCT, COSMOS, and GMAT.
 
 **Project Status:** In Development 
